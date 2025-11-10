@@ -1,0 +1,224 @@
+
+#dataset path settings
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: E:\\yolo\\ultralytics-8.2.48\\ultralytics\\datasets\\FGSD640d # dataset root dir
+
+# 使用自定义路径直接指向 YOLO 格式标签
+# YOLO 会将 images/xxx 自动映射到 labels/xxx_yolo (通过设置 images 和 labels 对应关系)
+train: 
+  images: images/train
+val:
+  images: images/val
+
+# names:
+# - sad
+# - asdas 
+
+
+
+# Classes for FGSD2021 - Fine-Grained Ship Detection
+names:
+  0: 凯泽级
+  1: 佩里级
+  2: 新港级
+  3: 其他
+  4: 自由级
+  5: 霍普级
+  6: 刘易斯和克拉克级
+  7: 提康德罗加级
+  8: 潜艇
+  9: 供应级
+  10: 仁慈级
+  11: 阿利·伯克级
+  12: 黄蜂级
+  13: 惠特贝岛级
+  14: 奥斯汀级
+  15: 塔瓦拉级
+  16: 复仇者级
+  17: 圣安东尼奥级
+  18: 独立级
+  19: 航母
+
+# Classes for DOTA 1.0
+#names:
+#  0: plane
+#  1: ship
+#  2: storage tank
+#  3: baseball diamond
+#  4: tennis court
+#  5: basketball court
+#  6: ground track field
+#  7: harbor
+#  8: bridge
+#  9: large vehicle
+#  10: small vehicle
+#  11: helicopter
+#  12: roundabout
+#  13: soccer ball field
+#  14: swimming pool
+
+#Classes for MSTAR
+
+#names:
+#  0: 2S1
+#  1: BRDM2
+#  2: BTR60
+#  3: D7
+#  4: T72
+#  5: BMP2
+#  6: BTR70
+#  7: T62
+#  8: ZIL131
+#  9: ZSU234
+
+#Classes for SRSDD
+#names:
+#  0: bulk-cargo
+#  1: Container
+#  2: ore-oil
+#  3: Dredger
+#  4: LawEnforce
+#  5: Fishing
+
+# Classes for GF3
+# names:
+#   0: aircraft_carrier
+#   1: otherm
+#   2: destroyer
+#   3: bulk_carrier
+#   4: other
+#   5: oil_tanker
+#   6: container_ship
+#   7: aircraft_carrier_2
+
+# Classes for FGSD640
+# names:
+#  0: Aircraft_carriers
+#  1: Wasp_class
+#  2: Tarawa_class
+#  3: Austin_class
+#  4: Whidbey_Island_class
+#  5: San_Antonio_class
+#  6: Newport_class
+#  7: Ticonderoga_class
+#  8: Arleigh_Burke_class
+#  9: Perry_class
+#  10: Lewis_and_Clark_class
+#  11: Supply_class
+#  12: Henry J. Kaiser_class
+#  13: Bob_Hope_Class
+#  14: Mercy_class
+#  15: Freedom_class
+#  16: Independence_class
+#  17: Avenger_class
+#  18: Submarine
+#  19: Other
+ 
+
+#Classes for FGSD2021
+# names:
+#   0: 航母
+#   1: 黄蜂级
+#   2: 塔瓦拉级
+#   3: 奥斯汀级
+#   4: 惠特贝岛级
+#   5: 圣安东尼奥级
+#   6: 新港级
+#   7: 提康德罗加级
+#   8: 阿利·伯克级
+#   9: 佩里级
+#   10: 刘易斯和克拉克级
+#   11: 供应级
+#   12: 凯泽级
+#   13: 霍普级
+#   14: 仁慈级
+#   15: 自由级
+#   16: 独立级
+#   17: 复仇者级
+#   18: 潜艇
+#   19: 其他
+ 
+
+# Classes for FGSD640SAR
+# names:
+#  0: Aircraft_carriers
+#  1: Wasp_class
+#  2: Tarawa_class
+#  3: Austin_class
+#  4: Whidbey_Island_class
+#  5: San_Antonio_class
+#  6: Newport_class
+#  7: Ticonderoga_class
+#  8: Arleigh_Burke_class
+#  9: Perry_class
+#  10: Lewis_and_Clark_class
+#  11: Supply_class
+#  12: Henry J. Kaiser_class
+#  13: Bob_Hope_Class
+#  14: Mercy_class
+#  15: Freedom_class
+#  16: Independence_class
+#  17: Avenger_class
+#  18: Submarine
+#  19: Other
+#  20: aircraft_carrier
+#  21: otherm
+#  22: destroyer
+#  23: bulk_carrier
+#  24: other
+#  25: oil_tanker
+#  26: container_ship
+#  27: aircraft_carrier_2
+
+
+# Classes for HRSC2016
+# names:
+#   1: ship
+#   2: aircraft_carrier
+#   3: warcraft
+#   4: merchant_ship
+#   5: Nimitz_class_aircraft_carrier
+#   6: Enterprise_class_aircraft_carrier
+#   7: Arleigh_Burke_class_destroyers
+#   8: WhidbeyIsland_class_landing_craft
+#   9: Perry_class_frigate
+#   10: Sanantonio_class_amphibious_transport_dock
+#   11: Ticonderoga_class_cruiser
+#   12: Kitty_Hawk_class_aircraft_carrier
+#   13: Admiral_Kuznetsov_aircraft_carrier
+#   14: Abukuma-class_destroyer_escort
+#   15: Austen_class_amphibious_transport_dock
+#   16: Tarawa-class_amphibious_assault_ship
+#   17: USS_Blue_Ridge_(LCC-19)
+#   18: Container_ship
+#   19: OXo
+#   20: Car_carrier
+#   21: None
+#   22: Hovercraft
+#   23: None
+#   24: yacht
+#   25: Container_ship
+#   26: Cruise_ship
+#   27: submarine
+#   28: lute
+#   29: Medical_ship
+#   30: Car_carrier
+#   31: Ford-class_aircraft_carriers
+#   32: Midway-class_aircraft_carrier
+#   33: Invincible-class_aircraft_carrier
+
+#
+
+
+
+
+
+
+
+
+###SSDD
+#names:
+#  0: ship
+
+# Download script/URL (optional)
+#download: https://github.com/ultralytics/yolov5/releases/download/v1.0/dota8.zip
